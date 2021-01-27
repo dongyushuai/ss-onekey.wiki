@@ -18,3 +18,6 @@ SyntaxError: invalid syntax
 - 执行`python2 get-pip.py`
 
 提示成功后再执行`sh shadowsocks.sh `即可安装并启动成功。
+
+
+参考：https://stackoverflow.com/questions/65866417/pip-install-failing-on-python2
